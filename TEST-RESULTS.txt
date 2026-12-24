@@ -1,0 +1,6 @@
+2026-12-24 — EE Academy CodeCamp 0.1
+JavaScript parse: PASS.
+54 original assertion checks: PASS using 10 correct fixtures in linkedom DOM emulator.
+10 invalid fixtures rejected: PASS.
+Step gating, local progress simulation, both language labels, sanitized preview with scripts/iframes and external URLs removed: PASS in DOM emulator.
+Physical browser/iPhone / Debian / responsive visual QA not yet checked. GitHub Pages publication pending owner approval.
