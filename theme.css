@@ -23,3 +23,19 @@ html[data-theme=light] #ee-statistics-banner button,html[data-theme=light] #ee-s
 html[data-theme] .legal-page{background:var(--panel);color:var(--ink);border-color:var(--border)}
 html[data-theme] .legal-page a{color:var(--accent)}
 html[data-theme] .legal-page .muted{color:var(--muted)}
+
+.ee-projects{width:100%;max-width:100%;min-width:0;margin:20px 0 0;padding:18px 0 0;border-top:1px solid var(--border,#355074);text-align:left;flex:1 0 100%;color:var(--ink);overflow-wrap:anywhere}
+.ee-projects h2{font-size:clamp(18px,2.4vw,24px);line-height:1.3;letter-spacing:normal;margin:0 0 12px;color:var(--ink)}
+.ee-projects .ee-project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.ee-projects .ee-project-grid li{min-width:0;margin:0;padding:0;max-width:none}
+.ee-projects .ee-project-grid a{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:5px;min-height:72px;height:100%;padding:12px;border:1px solid var(--border);border-radius:10px;color:var(--ink);background:var(--card,var(--panel));text-decoration:none;line-height:1.4;overflow-wrap:anywhere;white-space:normal}
+.ee-projects .ee-project-grid a:hover{border-color:var(--red,var(--accent));text-decoration:none}
+.ee-projects .ee-project-grid a:focus-visible{outline:3px solid var(--red,var(--accent));outline-offset:2px}
+.ee-projects strong{font:700 15px/1.4 system-ui,sans-serif;color:var(--red,var(--accent))}
+.ee-projects small{font:400 14px/1.4 system-ui,sans-serif;color:var(--muted)}
+.ee-projects .ee-project-tj{display:none}
+html[lang=tg] .ee-projects .ee-project-ru{display:none}
+html[lang=tg] .ee-projects .ee-project-tj{display:inline}
+.ee-projects[data-bilingual] .ee-project-tj,.ee-projects[data-bilingual] .ee-project-ru{display:block}
+@media(max-width:780px){.ee-projects .ee-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.ee-projects .ee-project-grid{grid-template-columns:1fr}}
