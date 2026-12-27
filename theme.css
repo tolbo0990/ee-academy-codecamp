@@ -46,3 +46,41 @@ html[lang=ru] [data-lang-text=ru],html[lang=tg] [data-lang-text=tg],html[lang=en
 @media(max-width:359px){.ee-projects .ee-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .academy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.academy-tile{display:flex;flex-direction:column;gap:6px;padding:14px;background:var(--panel);border:1px solid var(--border);border-radius:12px;min-width:0;overflow-wrap:anywhere}.academy-tile h3{margin:0;color:var(--ink);font-size:16px}.academy-tile p{margin:0;color:var(--muted);font-size:14px}.academy-link,.academy-status{display:inline-flex;align-items:center;min-height:44px;align-self:flex-start;font-size:14px;padding:5px 9px;margin-top:auto;overflow-wrap:anywhere}.academy-link{border:1px solid var(--border);border-radius:7px;font-weight:700}.academy-status{color:var(--muted)}.academy-catalog{scroll-margin-top:12px}@media(max-width:420px){.academy-grid{grid-template-columns:1fr}.head-actions button{max-width:100%}}
+
+/* EE shared design tokens: readable typography and spacing. */
+html[data-theme=dark]{color-scheme:dark;--bg:#0f1726;--surface:#1b293d;--card:#1b293d;--panel:#1b293d;--border:#344760;--ink:#eef3fb;--muted:#b6c4d8;--accent:#9bc7ff;--red:#9bc7ff;--action:#9bc7ff;--action-text:#12213a;--focus:#9bc7ff;--soft:#233550}
+html[data-theme=light]{color-scheme:light;--bg:#f3f6fb;--surface:#ffffff;--card:#ffffff;--panel:#ffffff;--border:#c7d3e3;--ink:#12213a;--muted:#475569;--accent:#174ea6;--red:#174ea6;--action:#174ea6;--action-text:#ffffff;--focus:#174ea6;--soft:#e5edf8}
+html[data-theme] body{font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+html[data-theme] :is(h1,h2,h3,button,select,input,textarea,summary,.ee-projects strong,.ee-projects small){font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+html[data-theme] [data-theme-toggle],html[data-theme] select{border-radius:14px;min-height:44px;background:var(--surface);color:var(--ink);border:1px solid var(--border);padding:8px 12px}
+html[data-theme] [data-theme-toggle]:focus-visible,html[data-theme] :is(button,select,a,input,textarea,summary):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+html[data-theme] .ee-projects .ee-project-grid a{background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:14px}
+html[data-theme] .ee-projects .ee-project-grid a:hover{border-color:var(--accent)}
+html[data-theme] .ee-projects strong{color:var(--accent)}
+html[data-theme] .ee-projects small{color:var(--muted)}
+html[data-theme] :is(.legal-page,.academy-tile,.academy-grid article){background:var(--surface);color:var(--ink);border-color:var(--border);border-radius:16px}
+html[data-theme] .legal-page a,html[data-theme] .academy-grid a{color:var(--accent)}
+
+html[data-theme] header,html[data-theme] .course,html[data-theme] .box,html[data-theme] .box h2{background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme] .course,html[data-theme] .box,html[data-theme] .notice{border-radius:16px}
+html[data-theme] .course{padding:16px;margin:8px 0}
+html[data-theme] :is(button,select){border-radius:14px;min-height:44px;max-width:100%;background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme] button.primary,html[data-theme] .stepnav [aria-current=true]{background:var(--action);color:var(--action-text);border-color:var(--action)}
+html[data-theme] .editor{background:var(--bg);color:var(--ink);font-family:ui-monospace,SFMono-Regular,monospace}
+html[data-theme] :is(.chip,.course .tag){background:var(--soft);color:var(--muted);border-radius:14px}
+html[data-theme] .course .tag.open{background:var(--soft);color:var(--accent)}
+html[data-theme] .notice:not(.pass):not(.fail){background:var(--soft);color:var(--ink);border-color:var(--border)}
+html[data-theme] .bar{background:var(--border)}html[data-theme] .bar div{background:var(--accent)}
+html[data-theme] .academy-link{min-height:44px;padding:8px 12px;background:var(--surface);border-radius:14px;color:var(--accent);border-color:var(--border)}
+html[data-theme] .academy-grid{gap:12px}html[data-theme] .academy-tile{gap:8px;padding:16px}
+html[data-theme] #ee-statistics-banner{background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme] #ee-statistics-banner h2{color:var(--ink)!important}html[data-theme] #ee-statistics-banner p{color:var(--muted)!important}
+html[data-theme] #ee-statistics-banner button,html[data-theme] #ee-statistics-settings{background:var(--surface);color:var(--ink);border-color:var(--border);min-height:44px}
+@media(max-width:580px){html[data-theme] .course{padding:12px}html[data-theme] header{padding:12px}}
+html[data-theme] .hero h1{overflow-wrap:anywhere;hyphens:auto}@media(max-width:359px){html[data-theme] .hero h1{font-size:30px}}
+
+html[data-theme] .ee-appearance-controls{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;max-width:100%;min-width:0}
+html[data-theme] .ee-appearance-controls :is(select,button){min-height:44px;min-width:0;max-width:100%;margin:0}
+html[data-theme] .ee-appearance-controls select{width:auto}
+html[data-theme] .ee-stand-header .head{display:flex;justify-content:flex-end;padding:8px 16px}
+@media(max-width:380px){html[data-theme] .ee-appearance-controls{justify-content:flex-start;gap:6px}}
