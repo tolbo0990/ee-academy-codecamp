@@ -1,0 +1,25 @@
+[data-theme-toggle]{font:600 14px/1.35 system-ui,sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:8px 12px;border:1px solid var(--border,#64748b);border-radius:10px;background:var(--card,var(--panel,#152035));color:var(--ink,#e9f0ff);cursor:pointer;white-space:normal;text-align:center;overflow-wrap:anywhere;box-sizing:border-box}
+[data-theme-toggle]:focus-visible{outline:3px solid var(--red,var(--accent,#8ac5ff));outline-offset:3px}
+html[data-theme=light]{color-scheme:light;--bg:#f5f8fc;--panel:#fff;--border:#c3d0e1;--ink:#10203b;--muted:#43546e;--accent:#174f9b}
+html[data-theme=dark]{color-scheme:dark;--bg:#0b1425;--panel:#14223b;--border:#355074;--ink:#eff5ff;--muted:#b8c9df;--accent:#a6d2ff}
+html[data-theme] body{background:var(--bg);color:var(--ink)}
+html[data-theme] header,html[data-theme] .course,html[data-theme] .box h2{background:var(--panel);color:var(--ink);border-color:var(--border)}
+html[data-theme] .head-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+html[data-theme] a{color:var(--accent)}
+html[data-theme] button.primary{background:#215ba5;color:#fff;border-color:#215ba5}
+html[data-theme=light] button:not(.primary),html[data-theme=light] select{background:#eaf0f9;color:#182b47;border-color:#aebed3}
+html[data-theme=light] .editor{background:#f8fafc;color:#14233c;border-top:1px solid var(--border)}
+html[data-theme=light] .chip,html[data-theme=light] .course .tag{background:#e6eef8;color:#304d72}
+html[data-theme=light] .course .tag.open,html[data-theme=light] .pass{background:#dff2e5;color:#184b2f;border-color:#9ac9ab}
+html[data-theme=light] .fail{background:#fce4e5;color:#8b2834;border-color:#d19298}
+html[data-theme=light] .notice:not(.pass):not(.fail){background:#e8f0fc;color:#123658;border-color:#b9cbed}
+html[data-theme=light] .stepnav [aria-current=true]{background:#215ba5;color:#fff}
+html[data-theme=light] .bar{background:#c4d3e8}
+html[data-theme=light] .bar div{background:#297d54}
+html[data-theme=light] #ee-statistics-banner{background:#fff;color:#10203b;border-color:#829bb7}
+html[data-theme=light] #ee-statistics-banner h2{color:#10203b!important}
+html[data-theme=light] #ee-statistics-banner p{color:#43546e!important}
+html[data-theme=light] #ee-statistics-banner button,html[data-theme=light] #ee-statistics-settings{background:#eaf0f9;color:#182b47;border-color:#829bb7}
+html[data-theme] .legal-page{background:var(--panel);color:var(--ink);border-color:var(--border)}
+html[data-theme] .legal-page a{color:var(--accent)}
+html[data-theme] .legal-page .muted{color:var(--muted)}
