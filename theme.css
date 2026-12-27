@@ -84,3 +84,10 @@ html[data-theme] .ee-appearance-controls :is(select,button){min-height:44px;min-
 html[data-theme] .ee-appearance-controls select{width:auto}
 html[data-theme] .ee-stand-header .head{display:flex;justify-content:flex-end;padding:8px 16px}
 @media(max-width:380px){html[data-theme] .ee-appearance-controls{justify-content:flex-start;gap:6px}}
+
+/* Compact legal documents: text-only links with an accessible tap target. */
+html[data-theme] footer .legal-links{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 14px;width:100%;max-width:100%;flex:1 0 100%;margin:0;padding:0;font-size:14px;line-height:1.35}
+html[data-theme] footer .legal-links a,html[data-theme] .legal-page nav a{display:inline-flex;align-items:center;justify-content:flex-start;min-height:44px;width:auto;max-width:100%;padding:0;margin:0;background:none;border:0;border-radius:0;box-shadow:none;color:var(--accent);font-size:14px;font-weight:500;line-height:1.35;text-align:left;text-decoration:underline;text-underline-offset:3px;white-space:normal;overflow-wrap:anywhere;flex:0 1 auto}
+html[data-theme] footer .legal-links a:hover,html[data-theme] .legal-page nav a:hover{text-decoration:underline;color:var(--accent)}
+html[data-theme] .legal-page nav{gap:0 14px;align-items:center}
+@media(max-width:359px){html[data-theme] footer .legal-links{justify-content:flex-start}}
